@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: cargoclick-account-deletion
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /account-deletion.html
